@@ -1,9 +1,9 @@
 {
-  "flow_http": "https://state-hash-randy-injured.trycloudflare.com",
-  "flow_ws": "wss://state-hash-randy-injured.trycloudflare.com",
-  "relay_http": "https://state-hash-randy-injured.trycloudflare.com/commander",
-  "relay_ws": "wss://state-hash-randy-injured.trycloudflare.com/commander/device",
-  "health": "https://state-hash-randy-injured.trycloudflare.com/commander/health",
-  "updated_at": "2026-12-11T22:52:17.164240Z",
+  "flow_http": "https://flow.paspuss.us",
+  "flow_ws": "wss://flow.paspuss.us",
+  "relay_http": "https://flow.paspuss.us/commander",
+  "relay_ws": "wss://flow.paspuss.us/commander/device",
+  "health": "https://flow.paspuss.us/commander/health",
+  "updated_at": "2026-12-11T22:55:23.397231Z",
   "publisher_vm": "paspuss-server"
 }
